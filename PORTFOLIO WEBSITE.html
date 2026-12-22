@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dhanishaa G M, portfolio</title>
+<meta name="claude:search" content="Portfolio of Dhanishaa G M, a student. Tap a toy spray gun and buttons to fire skills, certificates or projects as colourful bullets. Playful and bright.">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Figtree:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf5e9;--ink:#3a0d0d;--card:#fffdf8;--line:#e3a7a0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#fbf5e9;--ink:#3a0d0d;--card:#fffdf8;--line:#e3a7a0;color-scheme:light}}
+:root[data-theme=dark]{--bg:#fbf5e9;--ink:#3a0d0d;--card:#fffdf8;--line:#e3a7a0;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,sans-serif}
+main,nav,footer{max-width:960px;margin:auto;padding:18px}
+h1,h2,.logo{font-family:Unbounded,sans-serif;line-height:1.2}
+nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+a{color:inherit}nav a{margin-left:14px}
+h1{font-size:clamp(1.8rem,6vw,3.2rem);margin:28px 0 8px}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:24px;align-items:center}
+#gun{width:270px;height:210px;margin:20px auto;display:block;border:0;padding:0;background:none;cursor:pointer;position:relative;transform:rotate(-6deg)}
+#gun span{position:absolute;left:0;top:20px;width:100%;height:90px;border-radius:14px 30px 14px 14px;background:#b5121b;color:#fff;font:700 1.35rem/90px Unbounded,sans-serif;box-shadow:inset 0 -12px 0 #7a0b12}
+#gun::before{content:"";position:absolute;right:30px;top:100px;width:62px;height:105px;background:#7a0b12;border-radius:6px 6px 18px 18px;transform:skewX(12deg)}
+#gun::after{content:"";position:absolute;right:95px;top:105px;width:48px;height:38px;border:9px solid #b5121b;border-top:0;border-radius:0 0 24px 24px}
+#gun:active{transform:rotate(-12deg) translateX(10px)}
+#board{display:flex;flex-wrap:wrap;gap:10px;min-height:190px;padding:16px;border:2px dashed var(--line);border-radius:14px;margin-top:20px}
+.tag{border:0;border-radius:6px;padding:12px 16px;font:700 1rem Figtree,sans-serif;color:#111a3d;cursor:pointer;animation:fly .5s cubic-bezier(.2,1.4,.4,1) both}
+@keyframes fly{from{opacity:0;transform:translate(var(--x),-260px) rotate(140deg) scale(.3)}}
+@media(prefers-reduced-motion:reduce){.tag{animation:none}}
+#info{background:var(--card);border-radius:12px;padding:16px;margin-top:12px}
+section{margin-top:44px}
+.act{background:none;border:1px solid var(--ink);color:var(--ink);border-radius:20px;padding:6px 16px;font:inherit;cursor:pointer;margin-top:10px}
+.tag{animation:none;border-radius:6px 30px 30px 6px;padding:10px 22px 10px 14px}
+.act[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+body{overflow-x:hidden}
+</style>
+</head>
+<body>
+<nav><span class="logo">dhanishaa</span><span><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></span></nav>
+<main>
+<div class="hero">
+<div><h1>Hi, I’m Dhanishaa. I love making new things.</h1>
+<p>My work comes out of this gun. Choose what to fire.</p></div>
+<button id="gun" aria-label="Spray my work"><span>DHANISHAA</span></button>
+</div>
+<section id="work"><div><button class="act" data-k="Skills">Skills</button> <button class="act" data-k="Certificates">Certificates</button> <button class="act" data-k="Projects">Projects</button> </div>
+<div id="board"></div>
+<div id="info" aria-live="polite">Tap Skills, Certificates or Projects to fire.</div>
+</section>
+<section id="about"><h2>About me</h2>
+<img src="data:image/jpeg;base64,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" alt="Dhanishaa G M" style="width:160px;max-width:100%;border-radius:14px">
+<p>I’m a motivated Electronics and Communication Engineering undergraduate from Madurai, interested in IoT, embedded systems and emerging technologies. I want to apply what I know, build practical solutions and contribute to team projects.</p></section>
+<section><h2>Education</h2>
+<p><b>B.E. Electronics &amp; Communication Engineering</b>, 2026–2030<br>KPR Institute of Engineering and Technology, Coimbatore<br>Academic score: 94.8%</p>
+<p><b>Higher Secondary / Secondary Education</b><br>Mahatma Montessori School, Madurai</p></section>
+<section><h2>Skills</h2><p>C Programming, Core Java, Python, Arduino, Hardware Prototyping, MS Office, Problem Solving, Teamwork and Collaboration</p>
+<p><b>Coursework:</b> Programming Fundamentals, C Programming, Core Java, Python, ECE Fundamentals</p></section>
+<section><h2>Certifications</h2><ul>
+<li>Gemini Certified Student (K12), Google</li><li>Introduction to IoT and Digital Transformation, Cisco Networking Academy</li><li>MATLAB Onramp and Simulink Onramp, MathWorks</li><li>Google Ads Certification, Google Skillshop</li><li>Artificial Intelligence Fundamentals, IBM SkillsBuild</li><li>KICKOFF™ Project Management (Marketing), Project Management Institute</li><li>Introduction to Semiconductors, Intel</li><li>Core Java, Core Python, Core C and Core C++</li><li>CPR Training</li><li>Build and Deploy AI Applications with Docker and Kubernetes, HCL GUVI</li><li>5 Steps to Become an Expert in AI and Machine Learning in 2026, HCL GUVI</li></ul></section>
+<section><h2>Beyond class</h2><p><b>Debate Club Minister</b> in high school: a student leader who supported debates and discussions, building public speaking, teamwork and leadership.</p>
+<p><b>Languages:</b> English, Hindi<br><b>Hobbies:</b> reading technical blogs, writing articles, reading books</p></section>
+<section id="contact"><h2>Say hello</h2>
+<p>Madurai, Tamil Nadu<br>Phone: <a href="tel:+919025788962">9025788962</a><br>Email: <a href="mailto:dhanishamani@gmail.com">dhanishamani@gmail.com</a><br><a href="https://linkedin.com/in/dhanishaa-manikandan-668024434" target="_blank" rel="noopener">LinkedIn profile</a></p></section>
+</main>
+<script>
+const data={
+Skills:['C Programming','Core Java','Python','Arduino','Hardware Prototyping','MS Office','Problem Solving','Teamwork & Collaboration'],
+Certificates:['Gemini Certified Student (K12), Google','IoT and Digital Transformation, Cisco','MATLAB Onramp, MathWorks','Simulink Onramp, MathWorks','Google Ads Certification','AI Fundamentals, IBM SkillsBuild','KICKOFF Project Management (Marketing), PMI','Introduction to Semiconductors, Intel','Core Java','Core Python','Core C','Core C++','CPR Training','AI Apps with Docker and Kubernetes, HCL GUVI','5 Steps to AI and ML Expert, HCL GUVI'],
+Projects:['Fall Detection Wearable: Arduino Nano, tilt sensor and buzzer alert','Fresh Vault: solar-powered multizone cooling, SIH 2026','Smart Underground Cable Defect Detector','Haptic Gloves']};
+const colors=['#f6c9c4','#f2a7a0','#fbe3c6','#f7b9a8'];
+const board=document.getElementById('board'),info=document.getElementById('info'),gun=document.getElementById('gun');
+let current='Skills';
+function fire(kind){
+current=kind;board.textContent='';
+info.textContent=kind+' ('+data[kind].length+')';
+document.querySelectorAll('[data-k]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===kind));
+board.scrollIntoView({block:'nearest',behavior:'smooth'});
+const g=gun.getBoundingClientRect();
+data[kind].forEach((t,i)=>{
+const el=document.createElement('span');el.className='tag';el.textContent=t;el.style.background=colors[i%colors.length];
+board.appendChild(el);
+const r=el.getBoundingClientRect();
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)
+el.animate([{transform:`translate(${g.left-r.left}px,${g.top+40-r.top}px) scale(.2)`,opacity:0},{opacity:1,offset:.2},{transform:'none',opacity:1}],{duration:550,delay:i*110,easing:'cubic-bezier(.2,.9,.3,1.15)',fill:'backwards'});
+});
+}
+document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>fire(b.dataset.k));
+gun.onclick=()=>fire(current);
+</script>
+</body>
+</html>
